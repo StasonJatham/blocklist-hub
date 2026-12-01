@@ -1,0 +1,18 @@
+# Local pipeline state, credentials and logs
+.env
+.env.*
+*.token
+*.pem
+secrets/
+state-seen.json
+meta-*.json
+resolvers-raw.json
+resolvers-top50.txt
+resolvers-top50.txt.tmp
+resolvers.txt
+nameservers.txt
+all-resolvers.txt
+*.log
+hub-work/
+tmp/
+.DS_Store
