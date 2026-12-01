@@ -1,47 +1,72 @@
-# Home Threat Intel
+# Blocklist Hub
 
-Public honeypot-derived threat intelligence from Karl's T-Pot deployment.
+Public, machine-readable threat-intelligence feeds maintained from first-party honeypot telemetry and public community blocklists.
 
-## Files
+No API. Download the raw files directly.
+
+## Repository layout
+
+### IP reputation
 
 | File | Description |
 |---|---|
-| `blocklist.txt` | One attacker IP per line, no commentary. |
-| `attackers.json` | Enriched JSON: GeoIP, ASN, honeypots, ports, event types, first/last seen. |
-| `misp.csv` | MISP attribute CSV suitable for import. |
+| `blocklist.txt` | One IPv4 address per line. |
+| `attackers.json` | Enriched records: GeoIP, ASN, honeypots, ports, event types, signatures, first/last seen. |
+| `misp.csv` | MISP attribute CSV for the IP feed. |
 | `schema.json` | JSON Schema for `attackers.json`. |
 
-## Sources
+Source: internet-exposed honeypot sensors. Addresses are observed interacting with those sensors, then enriched with GeoIP and ASN data. Operator and sensor addresses are excluded.
 
-- IPs observed by the T-Pot honeypot in the **last 24 hours**.
-- T-Pot Elasticsearch events (Cowrie, Glutton, Dionaea, Suricata, and others).
-- GeoIP/ASN from [P3TERX/GeoLite.mmdb](https://github.com/P3TERX/GeoLite.mmdb) (MaxMind GeoLite2 City + ASN).
-- The operator's public IP and the honeypot server IP are excluded.
+### Domain blocklists
 
-## Schedule
+Two independent feeds with different use cases:
 
-Updated daily by n8n. Files are overwritten; git history keeps previous versions.
+| Directory | Intended use |
+|---|---|
+| `bad/` | Malware, phishing, command-and-control and other high-risk domains. |
+| `annoying/` | Advertising, tracking, telemetry and other low-risk nuisance domains. |
 
-## JSON shape
+Each directory contains:
 
-See `schema.json`. Each attacker record contains:
+| File | Description |
+|---|---|
+| `blocklist.txt` | One validated domain per line. |
+| `domains/<shard>.json` | Sorted domain records split by first character (`a`–`z`, `0`–`9`, `_`). |
+| `sources.json` | Source URLs and run metadata. |
+| `summary.json` | Counts and generation time. |
+| `misp.csv` | MISP attribute CSV for the domain feed. |
 
-- `ip`, `first_seen`, `last_seen`, `events`
-- `honeypots` (which T-Pot services saw it)
-- `ports`, `event_ids`, `user_agents`, `signatures`
-- `geo`: country code/name, region, city, latitude, longitude
-- `asn`: number and organisation
-- `sample`: one representative event
+Records are deduplicated and DNS-validated. Each shard record contains:
 
-## MISP import
+```json
+{
+  "domain": "example.invalid",
+  "category": "bad",
+  "sources": ["https://source.example/list.txt"],
+  "first_seen": "2026-01-01T00:00:00+00:00",
+  "last_seen": "2026-01-02T00:00:00+00:00"
+}
+```
 
-1. In MISP, create or open an event.
-2. Choose **Import Attributes** / **CSV import**.
-3. Upload `misp.csv`. Columns map to `type, category, to_ids, value, comment, first_seen, last_seen`.
-4. Review the preview; attributes are `ip-dst`, category `Network activity`, `to_ids=1`.
+Sources: public community blocklist collections, split into high-risk (`bad`) and nuisance (`annoying`) categories. Lists are fetched, parsed, deduplicated, and DNS-validated with [Magpie](https://github.com/PigeonSec/magpie) using resolver data from [PyResolvers](https://github.com/PigeonSec/pyresolvers). Per-domain source attribution and first/last-seen timestamps are retained.
 
-The CSV intentionally leaves event-level fields empty so it can be imported into any event.
+## Enrichment
 
-## Disclaimer
+- IP feed: GeoIP (country, region, city, coordinates), ASN number/organisation, honeypot names, destination ports, event identifiers, signatures, first/last seen.
+- Domain feeds: category, contributing source URLs, first/last seen.
 
-This is opportunistic honeypot data, not a curated blocklist. Scanners, researcher infrastructure, and false positives are expected. Do not block these IPs without your own review. No warranty; use at your own risk.
+## MISP
+
+Both CSVs use the standard MISP attribute import columns:
+
+```
+uuid,event_id,date,info,threat_level_id,analysis,distribution,sharing_group_id,type,category,to_ids,value,comment,first_seen,last_seen
+```
+
+IP attributes are `ip-dst`; domain attributes are `domain`, category `Network activity`, `to_ids=1`.
+
+## Notes
+
+- Updated automatically; files are overwritten and history is retained in Git.
+- Honeypot and public blocklist data can contain scanners, research infrastructure and false positives. Review before enforcement.
+- Provided without warranty.
