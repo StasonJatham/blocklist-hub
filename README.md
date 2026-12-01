@@ -34,7 +34,7 @@ Each directory contains:
 | `domains/<shard>.json` | Sorted domain records split by first character (`a`–`z`, `0`–`9`, `_`). |
 | `sources.json` | Source URLs, failed sources and run metadata. |
 | `summary.json` | Counts and generation time. |
-| `misp.csv` | MISP attribute CSV for the domain feed. |
+| `misp/<shard>.csv` | MISP attribute CSV shards, same keys as the JSON shards. |
 
 Shard record format:
 
