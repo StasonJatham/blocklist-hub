@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:18:18.205141+00:00",
+  "generated_at": "2026-12-01T07:25:50.256285+00:00",
   "window_minutes": 1440,
   "count": 997,
   "attackers": [
@@ -445,9 +445,9 @@
     },
     {
       "ip": "113.160.142.10",
-      "first_seen": "2026-11-30T07:18:16.677Z",
+      "first_seen": "2026-11-30T07:25:52.023Z",
       "last_seen": "2026-11-30T11:04:29.163Z",
-      "events": 4913,
+      "events": 4729,
       "honeypots": [
         "Suricata",
         "Dionaea"
@@ -463,7 +463,7 @@
       "sample": {
         "dest_port": 21,
         "type": "Suricata",
-        "@timestamp": "2026-11-30T07:18:16.677Z"
+        "@timestamp": "2026-11-30T07:25:52.023Z"
       },
       "geo": {
         "country_code": "VN",
@@ -480,9 +480,9 @@
     },
     {
       "ip": "154.18.197.29",
-      "first_seen": "2026-11-30T07:18:16.649Z",
+      "first_seen": "2026-11-30T07:25:49.327Z",
       "last_seen": "2026-11-30T10:14:17.257Z",
-      "events": 4689,
+      "events": 4492,
       "honeypots": [
         "Cowrie",
         "Suricata",
@@ -492,10 +492,10 @@
         22
       ],
       "event_ids": [
-        "cowrie.login.failed",
         "cowrie.session.closed",
         "cowrie.client.kex",
         "cowrie.client.version",
+        "cowrie.login.failed",
         "cowrie.session.connect"
       ],
       "user_agents": [],
@@ -504,9 +504,10 @@
         "SURICATA STREAM spurious retransmission"
       ],
       "sample": {
-        "dest_port": 22,
-        "type": "Suricata",
-        "@timestamp": "2026-11-30T07:18:16.649Z"
+        "type": "Cowrie",
+        "eventid": "cowrie.client.version",
+        "@timestamp": "2026-11-30T07:25:52.252Z",
+        "message": "Remote SSH version: SSH-2.0-Go"
       },
       "geo": {
         "country_code": "PH",
@@ -523,9 +524,9 @@
     },
     {
       "ip": "109.160.32.122",
-      "first_seen": "2026-11-30T07:18:16.610Z",
+      "first_seen": "2026-11-30T07:25:48.528Z",
       "last_seen": "2026-11-30T08:21:22.231Z",
-      "events": 3827,
+      "events": 3248,
       "honeypots": [
         "Cowrie",
         "Suricata",
@@ -535,9 +536,9 @@
         22
       ],
       "event_ids": [
+        "cowrie.session.closed",
         "cowrie.client.kex",
         "cowrie.client.version",
-        "cowrie.session.closed",
         "cowrie.session.connect",
         "cowrie.login.failed",
         "cowrie.command.input",
@@ -553,8 +554,10 @@
       ],
       "sample": {
         "dest_port": 22,
-        "type": "Fatt",
-        "@timestamp": "2026-11-30T07:18:16.625Z"
+        "type": "Cowrie",
+        "eventid": "cowrie.session.connect",
+        "message": "New connection: 109.160.32.122:53020 (172.23.0.2:22) [session: f4ad061d1593]",
+        "@timestamp": "2026-11-30T07:25:51.440Z"
       },
       "geo": {
         "country_code": "BG",
@@ -571,9 +574,9 @@
     },
     {
       "ip": "79.124.60.218",
-      "first_seen": "2026-11-30T07:18:17.712Z",
-      "last_seen": "2026-12-01T07:17:41.181Z",
-      "events": 2567,
+      "first_seen": "2026-11-30T07:25:49.305Z",
+      "last_seen": "2026-12-01T07:25:25.037Z",
+      "events": 2562,
       "honeypots": [
         "Suricata"
       ],
@@ -622,9 +625,9 @@
     },
     {
       "ip": "194.180.49.219",
-      "first_seen": "2026-11-30T07:18:53.749Z",
-      "last_seen": "2026-12-01T07:17:26.147Z",
-      "events": 2335,
+      "first_seen": "2026-11-30T07:25:54.294Z",
+      "last_seen": "2026-12-01T07:25:21.974Z",
+      "events": 2331,
       "honeypots": [
         "Suricata"
       ],
@@ -654,8 +657,8 @@
       "user_agents": [],
       "signatures": [],
       "sample": {
-        "@timestamp": "2026-12-01T07:14:40.277Z",
-        "dest_port": 29953,
+        "@timestamp": "2026-12-01T07:25:21.974Z",
+        "dest_port": 20723,
         "type": "Suricata"
       },
       "geo": {
@@ -673,8 +676,8 @@
     },
     {
       "ip": "79.124.49.174",
-      "first_seen": "2026-11-30T07:19:31.834Z",
-      "last_seen": "2026-12-01T07:17:10.986Z",
+      "first_seen": "2026-11-30T07:26:51.387Z",
+      "last_seen": "2026-12-01T07:25:09.351Z",
       "events": 2052,
       "honeypots": [
         "Suricata"
@@ -725,8 +728,8 @@
     {
       "ip": "194.180.49.217",
       "first_seen": "2026-11-30T15:59:35.709Z",
-      "last_seen": "2026-12-01T07:17:30.158Z",
-      "events": 1936,
+      "last_seen": "2026-12-01T07:25:37.008Z",
+      "events": 1951,
       "honeypots": [
         "Suricata"
       ],
@@ -896,9 +899,9 @@
     },
     {
       "ip": "91.148.190.73",
-      "first_seen": "2026-11-30T07:19:39.776Z",
-      "last_seen": "2026-12-01T07:17:44.180Z",
-      "events": 1076,
+      "first_seen": "2026-11-30T07:26:03.885Z",
+      "last_seen": "2026-12-01T07:24:07.950Z",
+      "events": 1074,
       "honeypots": [
         "Suricata"
       ],
@@ -916,9 +919,9 @@
         1378,
         1464,
         1471,
+        1473,
         1653,
         1692,
-        1733,
         3348,
         6412,
         25138,
@@ -928,8 +931,8 @@
       "user_agents": [],
       "signatures": [],
       "sample": {
-        "@timestamp": "2026-12-01T07:17:44.180Z",
-        "dest_port": 29629,
+        "@timestamp": "2026-12-01T07:24:07.950Z",
+        "dest_port": 30669,
         "type": "Suricata"
       },
       "geo": {
@@ -1062,7 +1065,7 @@
       ],
       "sample": {
         "type": "Suricata",
-        "@timestamp": "2026-11-30T23:59:51.222Z",
+        "@timestamp": "2026-12-01T00:00:46.793Z",
         "dest_port": 5900
       },
       "geo": {
@@ -1179,8 +1182,8 @@
     {
       "ip": "92.118.39.14",
       "first_seen": "2026-12-01T04:54:49.319Z",
-      "last_seen": "2026-12-01T07:18:06.198Z",
-      "events": 606,
+      "last_seen": "2026-12-01T07:25:29.928Z",
+      "events": 632,
       "honeypots": [
         "Cowrie",
         "Suricata",
@@ -1207,9 +1210,9 @@
         "SURICATA STREAM spurious retransmission"
       ],
       "sample": {
-        "type": "Fatt",
-        "@timestamp": "2026-12-01T07:18:00.793Z",
-        "dest_port": 22
+        "@timestamp": "2026-12-01T07:25:29.928Z",
+        "dest_port": 22,
+        "type": "Suricata"
       },
       "geo": {
         "country_code": "US",
@@ -1363,10 +1366,77 @@
       }
     },
     {
+      "ip": "18.116.101.220",
+      "first_seen": "2026-11-30T07:26:00.812Z",
+      "last_seen": "2026-12-01T07:24:42.073Z",
+      "events": 532,
+      "honeypots": [
+        "Suricata",
+        "Glutton",
+        "Redishoneypot",
+        "Dionaea",
+        "Adbhoney",
+        "Fatt",
+        "ConPot",
+        "Honeyaml"
+      ],
+      "ports": [
+        83,
+        143,
+        995,
+        1723,
+        3000,
+        5432,
+        5901,
+        6379,
+        7000,
+        8010,
+        8090,
+        8092,
+        8180,
+        8181,
+        8282,
+        8800,
+        8999,
+        10003,
+        30002,
+        55555
+      ],
+      "event_ids": [
+        "adbhoney.session.connect",
+        "adbhoney.session.closed"
+      ],
+      "user_agents": [],
+      "signatures": [
+        "SURICATA Applayer Mismatch protocol both directions",
+        "SURICATA Applayer Detect protocol only one direction",
+        "SURICATA TLS invalid record type",
+        "ET INFO SSH session in progress on Unusual Port",
+        "SURICATA SSH invalid banner"
+      ],
+      "sample": {
+        "type": "Suricata",
+        "@timestamp": "2026-11-30T22:22:34.690Z",
+        "dest_port": 22227
+      },
+      "geo": {
+        "country_code": "US",
+        "country": "United States",
+        "region": "Ohio",
+        "city": "Columbus",
+        "latitude": 39.9587,
+        "longitude": -82.9987
+      },
+      "asn": {
+        "number": 16509,
+        "org": "Amazon.com, Inc."
+      }
+    },
+    {
       "ip": "109.205.211.57",
       "first_seen": "2026-11-30T17:24:43.792Z",
-      "last_seen": "2026-12-01T07:15:40.132Z",
-      "events": 516,
+      "last_seen": "2026-12-01T07:25:18.019Z",
+      "events": 521,
       "honeypots": [
         "Suricata"
       ],
@@ -1414,76 +1484,10 @@
       }
     },
     {
-      "ip": "18.116.101.220",
-      "first_seen": "2026-11-30T07:26:00.812Z",
-      "last_seen": "2026-12-01T06:46:57.469Z",
-      "events": 497,
-      "honeypots": [
-        "Suricata",
-        "Glutton",
-        "Redishoneypot",
-        "Fatt",
-        "Adbhoney",
-        "ConPot",
-        "Honeyaml"
-      ],
-      "ports": [
-        83,
-        143,
-        995,
-        3000,
-        5432,
-        5901,
-        6379,
-        7000,
-        8010,
-        8090,
-        8092,
-        8180,
-        8181,
-        8282,
-        8800,
-        8999,
-        10003,
-        30002,
-        31337,
-        55555
-      ],
-      "event_ids": [
-        "adbhoney.session.closed",
-        "adbhoney.session.connect"
-      ],
-      "user_agents": [],
-      "signatures": [
-        "SURICATA Applayer Mismatch protocol both directions",
-        "SURICATA Applayer Detect protocol only one direction",
-        "SURICATA TLS invalid record type",
-        "ET INFO SSH session in progress on Unusual Port",
-        "SURICATA SSH invalid banner"
-      ],
-      "sample": {
-        "type": "Suricata",
-        "@timestamp": "2026-11-30T22:22:34.690Z",
-        "dest_port": 22227
-      },
-      "geo": {
-        "country_code": "US",
-        "country": "United States",
-        "region": "Ohio",
-        "city": "Columbus",
-        "latitude": 39.9587,
-        "longitude": -82.9987
-      },
-      "asn": {
-        "number": 16509,
-        "org": "Amazon.com, Inc."
-      }
-    },
-    {
       "ip": "18.218.118.203",
       "first_seen": "2026-11-30T08:07:03.139Z",
-      "last_seen": "2026-12-01T05:06:33.006Z",
-      "events": 480,
+      "last_seen": "2026-12-01T07:23:13.947Z",
+      "events": 484,
       "honeypots": [
         "Suricata",
         "Glutton",
@@ -1520,9 +1524,9 @@
         "SURICATA STREAM spurious retransmission"
       ],
       "sample": {
-        "type": "Glutton",
-        "@timestamp": "2026-12-01T05:04:14.522819107Z",
-        "dest_port": 2086
+        "@timestamp": "2026-12-01T07:23:13.947Z",
+        "dest_port": 8443,
+        "type": "Suricata"
       },
       "geo": {
         "country_code": "US",
@@ -1588,9 +1592,9 @@
     },
     {
       "ip": "192.3.154.35",
-      "first_seen": "2026-11-30T07:20:28.084Z",
-      "last_seen": "2026-12-01T07:07:06.442Z",
-      "events": 468,
+      "first_seen": "2026-11-30T07:26:24.234Z",
+      "last_seen": "2026-12-01T07:23:12.985Z",
+      "events": 467,
       "honeypots": [
         "Suricata"
       ],
@@ -1687,20 +1691,20 @@
     },
     {
       "ip": "75.127.11.211",
-      "first_seen": "2026-11-30T07:19:06.858Z",
-      "last_seen": "2026-12-01T07:18:08.898Z",
+      "first_seen": "2026-11-30T07:26:42.258Z",
+      "last_seen": "2026-12-01T07:24:10.018Z",
       "events": 403,
       "honeypots": [
         "Suricata"
       ],
       "ports": [
         16003,
+        16008,
         16009,
         16010,
         16012,
         16014,
         16015,
-        16016,
         16017,
         16018,
         16019,
@@ -1719,8 +1723,8 @@
       "user_agents": [],
       "signatures": [],
       "sample": {
-        "@timestamp": "2026-12-01T07:18:08.898Z",
-        "dest_port": 16038,
+        "@timestamp": "2026-12-01T07:24:01.961Z",
+        "dest_port": 16008,
         "type": "Suricata"
       },
       "geo": {
@@ -1734,51 +1738,6 @@
       "asn": {
         "number": 36352,
         "org": "HostPapa"
-      }
-    },
-    {
-      "ip": "95.214.53.196",
-      "first_seen": "2026-11-30T07:20:58.714Z",
-      "last_seen": "2026-12-01T07:14:54.276Z",
-      "events": 401,
-      "honeypots": [
-        "Suricata",
-        "Glutton",
-        "Fatt"
-      ],
-      "ports": [
-        1,
-        443,
-        1080,
-        3629,
-        4145,
-        4153,
-        5678,
-        10800,
-        10801,
-        16379
-      ],
-      "event_ids": [],
-      "user_agents": [],
-      "signatures": [
-        "SURICATA STREAM spurious retransmission"
-      ],
-      "sample": {
-        "dest_port": 3629,
-        "type": "Glutton",
-        "@timestamp": "2026-11-30T07:20:58.819995754Z"
-      },
-      "geo": {
-        "country_code": "PL",
-        "country": "Poland",
-        "region": null,
-        "city": null,
-        "latitude": 52.2394,
-        "longitude": 21.0362
-      },
-      "asn": {
-        "number": 201814,
-        "org": "MEVSPACE sp. z o.o."
       }
     },
     {
@@ -1844,10 +1803,55 @@
       }
     },
     {
+      "ip": "95.214.53.196",
+      "first_seen": "2026-11-30T07:32:23.003Z",
+      "last_seen": "2026-12-01T07:14:54.276Z",
+      "events": 383,
+      "honeypots": [
+        "Suricata",
+        "Glutton",
+        "Fatt"
+      ],
+      "ports": [
+        1,
+        443,
+        1080,
+        3629,
+        4145,
+        4153,
+        5678,
+        10800,
+        10801,
+        16379
+      ],
+      "event_ids": [],
+      "user_agents": [],
+      "signatures": [
+        "SURICATA STREAM spurious retransmission"
+      ],
+      "sample": {
+        "dest_port": 4145,
+        "type": "Glutton",
+        "@timestamp": "2026-11-30T07:32:23.555994930Z"
+      },
+      "geo": {
+        "country_code": "PL",
+        "country": "Poland",
+        "region": null,
+        "city": null,
+        "latitude": 52.2394,
+        "longitude": 21.0362
+      },
+      "asn": {
+        "number": 201814,
+        "org": "MEVSPACE sp. z o.o."
+      }
+    },
+    {
       "ip": "23.95.132.49",
-      "first_seen": "2026-11-30T07:18:44.699Z",
-      "last_seen": "2026-12-01T07:18:02.204Z",
-      "events": 385,
+      "first_seen": "2026-11-30T07:28:07.467Z",
+      "last_seen": "2026-12-01T07:25:15.608Z",
+      "events": 380,
       "honeypots": [
         "Suricata"
       ],
@@ -1877,9 +1881,9 @@
       "user_agents": [],
       "signatures": [],
       "sample": {
-        "type": "Suricata",
-        "@timestamp": "2026-11-30T23:58:59.103Z",
-        "dest_port": 17502
+        "@timestamp": "2026-12-01T07:25:15.608Z",
+        "dest_port": 17650,
+        "type": "Suricata"
       },
       "geo": {
         "country_code": "US",
@@ -1896,9 +1900,9 @@
     },
     {
       "ip": "192.3.154.61",
-      "first_seen": "2026-11-30T07:22:08.915Z",
-      "last_seen": "2026-12-01T07:18:10.981Z",
-      "events": 375,
+      "first_seen": "2026-11-30T07:36:24.817Z",
+      "last_seen": "2026-12-01T07:23:30.900Z",
+      "events": 377,
       "honeypots": [
         "Suricata"
       ],
@@ -1928,8 +1932,8 @@
       "user_agents": [],
       "signatures": [],
       "sample": {
-        "@timestamp": "2026-12-01T07:18:10.981Z",
-        "dest_port": 22505,
+        "@timestamp": "2026-12-01T07:23:30.900Z",
+        "dest_port": 22150,
         "type": "Suricata"
       },
       "geo": {
@@ -1947,15 +1951,14 @@
     },
     {
       "ip": "23.95.186.164",
-      "first_seen": "2026-11-30T07:22:15.013Z",
-      "last_seen": "2026-12-01T07:16:54.406Z",
-      "events": 370,
+      "first_seen": "2026-11-30T07:29:32.764Z",
+      "last_seen": "2026-12-01T07:23:52.950Z",
+      "events": 371,
       "honeypots": [
         "Suricata"
       ],
       "ports": [
         19003,
-        19004,
         19005,
         19006,
         19008,
@@ -1973,15 +1976,16 @@
         19034,
         19036,
         19038,
-        19043
+        19043,
+        19045
       ],
       "event_ids": [],
       "user_agents": [],
       "signatures": [],
       "sample": {
-        "@timestamp": "2026-12-01T07:15:38.043Z",
-        "dest_port": 19641,
-        "type": "Suricata"
+        "type": "Suricata",
+        "@timestamp": "2026-11-30T23:48:12.987Z",
+        "dest_port": 19006
       },
       "geo": {
         "country_code": "US",
@@ -1998,9 +2002,9 @@
     },
     {
       "ip": "198.144.189.68",
-      "first_seen": "2026-11-30T07:23:49.571Z",
-      "last_seen": "2026-12-01T07:17:16.031Z",
-      "events": 368,
+      "first_seen": "2026-11-30T07:26:00.407Z",
+      "last_seen": "2026-12-01T07:24:35.108Z",
+      "events": 369,
       "honeypots": [
         "Suricata"
       ],
@@ -2105,10 +2109,71 @@
       }
     },
     {
+      "ip": "207.154.204.0",
+      "first_seen": "2026-11-30T08:18:18.746Z",
+      "last_seen": "2026-12-01T07:25:28.028Z",
+      "events": 364,
+      "honeypots": [
+        "Suricata",
+        "Glutton",
+        "ConPot",
+        "Wordpot",
+        "Ciscoasa",
+        "Honeyaml"
+      ],
+      "ports": [
+        443,
+        2727,
+        3000,
+        4242,
+        4322,
+        4444,
+        4449,
+        5202,
+        5205,
+        6606,
+        7080,
+        7081,
+        7705,
+        7777,
+        7878,
+        8080,
+        8443,
+        8666,
+        31337,
+        60000
+      ],
+      "event_ids": [],
+      "user_agents": [],
+      "signatures": [
+        "SURICATA STREAM spurious retransmission",
+        "SURICATA Applayer Detect protocol only one direction",
+        "SURICATA TLS invalid record type",
+        "SURICATA Applayer Mismatch protocol both directions"
+      ],
+      "sample": {
+        "type": "Suricata",
+        "@timestamp": "2026-11-30T23:52:38.689Z",
+        "dest_port": 4322
+      },
+      "geo": {
+        "country_code": "DE",
+        "country": "Germany",
+        "region": "Hesse",
+        "city": "Frankfurt am Main",
+        "latitude": 50.1169,
+        "longitude": 8.6837
+      },
+      "asn": {
+        "number": 14061,
+        "org": "DigitalOcean, LLC"
+      }
+    },
+    {
       "ip": "134.175.222.132",
       "first_seen": "2026-11-30T10:27:44.455Z",
-      "last_seen": "2026-12-01T07:16:20.234Z",
-      "events": 358,
+      "last_seen": "2026-12-01T07:24:14.982Z",
+      "events": 360,
       "honeypots": [
         "Suricata"
       ],
@@ -2140,9 +2205,9 @@
     },
     {
       "ip": "23.95.197.207",
-      "first_seen": "2026-11-30T07:21:52.838Z",
-      "last_seen": "2026-12-01T07:11:27.692Z",
-      "events": 356,
+      "first_seen": "2026-11-30T07:36:52.756Z",
+      "last_seen": "2026-12-01T07:24:18.015Z",
+      "events": 357,
       "honeypots": [
         "Suricata"
       ],
@@ -2172,9 +2237,9 @@
       "user_agents": [],
       "signatures": [],
       "sample": {
-        "type": "Suricata",
-        "@timestamp": "2026-11-30T23:59:18.306Z",
-        "dest_port": 20550
+        "@timestamp": "2026-12-01T07:23:43.002Z",
+        "dest_port": 20494,
+        "type": "Suricata"
       },
       "geo": {
         "country_code": "US",
@@ -2388,67 +2453,6 @@
       }
     },
     {
-      "ip": "207.154.204.0",
-      "first_seen": "2026-11-30T08:18:18.746Z",
-      "last_seen": "2026-11-30T23:52:43.655Z",
-      "events": 283,
-      "honeypots": [
-        "Suricata",
-        "Glutton",
-        "ConPot",
-        "Wordpot",
-        "Ciscoasa",
-        "Honeyaml"
-      ],
-      "ports": [
-        443,
-        2404,
-        2727,
-        3000,
-        4242,
-        4322,
-        4449,
-        5202,
-        5205,
-        6606,
-        7081,
-        7705,
-        7777,
-        8080,
-        8443,
-        8666,
-        31337,
-        56001,
-        56003,
-        60000
-      ],
-      "event_ids": [],
-      "user_agents": [],
-      "signatures": [
-        "SURICATA STREAM spurious retransmission",
-        "SURICATA Applayer Detect protocol only one direction",
-        "SURICATA TLS invalid record type",
-        "SURICATA Applayer Mismatch protocol both directions"
-      ],
-      "sample": {
-        "type": "Suricata",
-        "@timestamp": "2026-11-30T23:52:38.689Z",
-        "dest_port": 4322
-      },
-      "geo": {
-        "country_code": "DE",
-        "country": "Germany",
-        "region": "Hesse",
-        "city": "Frankfurt am Main",
-        "latitude": 50.1169,
-        "longitude": 8.6837
-      },
-      "asn": {
-        "number": 14061,
-        "org": "DigitalOcean, LLC"
-      }
-    },
-    {
       "ip": "199.247.18.245",
       "first_seen": "2026-11-30T11:07:07.000Z",
       "last_seen": "2026-12-01T03:41:58.999Z",
@@ -2610,8 +2614,8 @@
     },
     {
       "ip": "46.29.26.163",
-      "first_seen": "2026-11-30T07:18:40.827Z",
-      "last_seen": "2026-12-01T07:12:07.924Z",
+      "first_seen": "2026-11-30T07:29:07.190Z",
+      "last_seen": "2026-12-01T07:22:42.977Z",
       "events": 266,
       "honeypots": [
         "Suricata",
@@ -2875,9 +2879,9 @@
     },
     {
       "ip": "183.204.62.122",
-      "first_seen": "2026-11-30T07:24:04.981Z",
+      "first_seen": "2026-11-30T08:30:41.559Z",
       "last_seen": "2026-12-01T07:10:39.697Z",
-      "events": 201,
+      "events": 198,
       "honeypots": [
         "Suricata",
         "Glutton"
@@ -3202,10 +3206,62 @@
       }
     },
     {
+      "ip": "195.182.16.183",
+      "first_seen": "2026-11-30T07:28:57.459Z",
+      "last_seen": "2026-12-01T07:21:16.608Z",
+      "events": 179,
+      "honeypots": [
+        "Suricata",
+        "Glutton"
+      ],
+      "ports": [
+        8239,
+        8240,
+        8241,
+        8242,
+        8243,
+        8244,
+        8245,
+        8246,
+        8247,
+        8248,
+        8249,
+        8250,
+        8251,
+        8252,
+        8253,
+        8254,
+        8255,
+        8256,
+        8257,
+        8258
+      ],
+      "event_ids": [],
+      "user_agents": [],
+      "signatures": [],
+      "sample": {
+        "type": "Glutton",
+        "@timestamp": "2026-12-01T07:20:15.601443027Z",
+        "dest_port": 8283
+      },
+      "geo": {
+        "country_code": "DE",
+        "country": "Germany",
+        "region": "Hesse",
+        "city": "Frankfurt am Main",
+        "latitude": 50.1169,
+        "longitude": 8.6837
+      },
+      "asn": {
+        "number": 206264,
+        "org": "Amarutu Technology Ltd"
+      }
+    },
+    {
       "ip": "183.204.62.121",
-      "first_seen": "2026-11-30T07:24:10.226Z",
+      "first_seen": "2026-11-30T08:58:53.664Z",
       "last_seen": "2026-12-01T07:14:19.305Z",
-      "events": 178,
+      "events": 175,
       "honeypots": [
         "Suricata",
         "Glutton"
@@ -3253,58 +3309,6 @@
       "asn": {
         "number": 9808,
         "org": "China Mobile Communications Group Co., Ltd."
-      }
-    },
-    {
-      "ip": "195.182.16.183",
-      "first_seen": "2026-11-30T07:28:57.459Z",
-      "last_seen": "2026-12-01T07:04:58.430Z",
-      "events": 176,
-      "honeypots": [
-        "Suricata",
-        "Glutton"
-      ],
-      "ports": [
-        8239,
-        8240,
-        8241,
-        8242,
-        8243,
-        8244,
-        8245,
-        8246,
-        8247,
-        8248,
-        8249,
-        8250,
-        8251,
-        8252,
-        8253,
-        8254,
-        8255,
-        8256,
-        8257,
-        8258
-      ],
-      "event_ids": [],
-      "user_agents": [],
-      "signatures": [],
-      "sample": {
-        "@timestamp": "2026-12-01T07:04:58.430Z",
-        "dest_port": 8283,
-        "type": "Suricata"
-      },
-      "geo": {
-        "country_code": "DE",
-        "country": "Germany",
-        "region": "Hesse",
-        "city": "Frankfurt am Main",
-        "latitude": 50.1169,
-        "longitude": 8.6837
-      },
-      "asn": {
-        "number": 206264,
-        "org": "Amarutu Technology Ltd"
       }
     },
     {
@@ -3642,10 +3646,9 @@
         "SURICATA STREAM reassembly sequence GAP -- missing packet(s)"
       ],
       "sample": {
-        "type": "Cowrie",
-        "@timestamp": "2026-11-30T23:57:25.429Z",
-        "message": "SSH client hassh fingerprint: 16443846184eafde36765c9bab2f4397",
-        "eventid": "cowrie.client.kex"
+        "type": "Suricata",
+        "@timestamp": "2026-12-01T00:01:35.992Z",
+        "dest_port": 22
       },
       "geo": {
         "country_code": "US",
@@ -3796,6 +3799,51 @@
       "asn": {
         "number": 7922,
         "org": "Comcast Cable Communications, LLC"
+      }
+    },
+    {
+      "ip": "103.137.69.197",
+      "first_seen": "2026-12-01T07:19:27.866Z",
+      "last_seen": "2026-12-01T07:21:13.623Z",
+      "events": 144,
+      "honeypots": [
+        "Cowrie",
+        "Suricata"
+      ],
+      "ports": [
+        23
+      ],
+      "event_ids": [
+        "cowrie.session.closed",
+        "cowrie.session.connect",
+        "cowrie.telnet.option",
+        "cowrie.login.failed",
+        "cowrie.command.input",
+        "cowrie.command.failed",
+        "cowrie.log.closed",
+        "cowrie.login.success",
+        "cowrie.session.params"
+      ],
+      "user_agents": [],
+      "signatures": [],
+      "sample": {
+        "eventid": "cowrie.session.connect",
+        "@timestamp": "2026-12-01T07:20:02.805Z",
+        "dest_port": 23,
+        "message": "New connection: 103.137.69.197:58602 (172.21.0.2:23) [session: 4e4f47aba791]",
+        "type": "Cowrie"
+      },
+      "geo": {
+        "country_code": "PK",
+        "country": "Pakistan",
+        "region": "Punjab",
+        "city": "Lahore",
+        "latitude": 31.5826,
+        "longitude": 74.3276
+      },
+      "asn": {
+        "number": 137561,
+        "org": "WAYLINK"
       }
     },
     {
@@ -4321,8 +4369,8 @@
       "signatures": [],
       "sample": {
         "type": "Suricata",
-        "@timestamp": "2026-12-01T00:07:31.764Z",
-        "dest_port": 179
+        "@timestamp": "2026-11-30T23:58:29.187Z",
+        "dest_port": 161
       },
       "geo": {
         "country_code": "US",
@@ -4991,54 +5039,6 @@
       "asn": {
         "number": 25369,
         "org": "Hydra Communications Ltd"
-      }
-    },
-    {
-      "ip": "92.118.39.71",
-      "first_seen": "2026-11-30T07:19:09.826Z",
-      "last_seen": "2026-11-30T07:30:14.196Z",
-      "events": 109,
-      "honeypots": [
-        "Cowrie",
-        "Suricata",
-        "Fatt"
-      ],
-      "ports": [
-        22
-      ],
-      "event_ids": [
-        "cowrie.command.input",
-        "cowrie.command.failed",
-        "cowrie.client.kex",
-        "cowrie.client.version",
-        "cowrie.session.closed",
-        "cowrie.session.connect",
-        "cowrie.login.failed",
-        "cowrie.client.size",
-        "cowrie.log.closed",
-        "cowrie.login.success"
-      ],
-      "user_agents": [],
-      "signatures": [
-        "ET INFO SSH session in progress on Expected Port",
-        "SURICATA STREAM spurious retransmission"
-      ],
-      "sample": {
-        "dest_port": 22,
-        "type": "Suricata",
-        "@timestamp": "2026-11-30T07:19:09.826Z"
-      },
-      "geo": {
-        "country_code": "US",
-        "country": "United States",
-        "region": "Texas",
-        "city": "Dallas",
-        "latitude": 32.7797,
-        "longitude": -96.8022
-      },
-      "asn": {
-        "number": 47890,
-        "org": "Unmanaged Ltd"
       }
     },
     {
@@ -9118,60 +9118,6 @@
       }
     },
     {
-      "ip": "80.66.83.80",
-      "first_seen": "2026-11-30T07:19:06.253Z",
-      "last_seen": "2026-12-01T07:17:42.234Z",
-      "events": 91,
-      "honeypots": [
-        "Suricata",
-        "Glutton"
-      ],
-      "ports": [
-        994,
-        1441,
-        1588,
-        2013,
-        3088,
-        3100,
-        3388,
-        3391,
-        7788,
-        9099,
-        49206,
-        49697,
-        49735,
-        49740,
-        49746,
-        49753,
-        49756,
-        49758,
-        49806,
-        50002
-      ],
-      "event_ids": [],
-      "user_agents": [],
-      "signatures": [
-        "SURICATA STREAM Packet with broken ack"
-      ],
-      "sample": {
-        "@timestamp": "2026-12-01T07:17:42.234Z",
-        "dest_port": 6601,
-        "type": "Suricata"
-      },
-      "geo": {
-        "country_code": "RU",
-        "country": "Russia",
-        "region": null,
-        "city": null,
-        "latitude": 55.7386,
-        "longitude": 37.6068
-      },
-      "asn": {
-        "number": 216473,
-        "org": "Bashinskii Vadim Ruslanovich"
-      }
-    },
-    {
       "ip": "154.16.44.112",
       "first_seen": "2026-11-30T12:58:11.009Z",
       "last_seen": "2026-12-01T07:17:18.089Z",
@@ -10354,6 +10300,42 @@
       "asn": {
         "number": 25369,
         "org": "Hydra Communications Ltd"
+      }
+    },
+    {
+      "ip": "157.230.119.211",
+      "first_seen": "2026-12-01T01:16:06.999Z",
+      "last_seen": "2026-12-01T07:18:25.371Z",
+      "events": 88,
+      "honeypots": [
+        "Cowrie",
+        "Suricata"
+      ],
+      "ports": [
+        23
+      ],
+      "event_ids": [
+        "cowrie.session.closed",
+        "cowrie.session.connect"
+      ],
+      "user_agents": [],
+      "signatures": [],
+      "sample": {
+        "@timestamp": "2026-12-01T07:18:20.341Z",
+        "dest_port": 23,
+        "type": "Suricata"
+      },
+      "geo": {
+        "country_code": "DE",
+        "country": "Germany",
+        "region": "Hesse",
+        "city": "Frankfurt am Main",
+        "latitude": 50.1169,
+        "longitude": 8.6837
+      },
+      "asn": {
+        "number": 14061,
+        "org": "DigitalOcean, LLC"
       }
     },
     {
@@ -11810,44 +11792,6 @@
       "asn": {
         "number": 25369,
         "org": "Hydra Communications Ltd"
-      }
-    },
-    {
-      "ip": "157.230.119.211",
-      "first_seen": "2026-12-01T01:16:06.999Z",
-      "last_seen": "2026-12-01T07:17:20.680Z",
-      "events": 86,
-      "honeypots": [
-        "Cowrie",
-        "Suricata"
-      ],
-      "ports": [
-        23
-      ],
-      "event_ids": [
-        "cowrie.session.closed",
-        "cowrie.session.connect"
-      ],
-      "user_agents": [],
-      "signatures": [],
-      "sample": {
-        "dest_port": 23,
-        "eventid": "cowrie.session.connect",
-        "type": "Cowrie",
-        "@timestamp": "2026-12-01T07:17:19.729Z",
-        "message": "New connection: 157.230.119.211:44328 (172.21.0.2:23) [session: fb524d08324a]"
-      },
-      "geo": {
-        "country_code": "DE",
-        "country": "Germany",
-        "region": "Hesse",
-        "city": "Frankfurt am Main",
-        "latitude": 50.1169,
-        "longitude": 8.6837
-      },
-      "asn": {
-        "number": 14061,
-        "org": "DigitalOcean, LLC"
       }
     },
     {
@@ -14344,6 +14288,60 @@
       "asn": {
         "number": 25369,
         "org": "Hydra Communications Ltd"
+      }
+    },
+    {
+      "ip": "80.66.83.80",
+      "first_seen": "2026-11-30T07:29:42.351Z",
+      "last_seen": "2026-12-01T07:17:42.234Z",
+      "events": 84,
+      "honeypots": [
+        "Suricata",
+        "Glutton"
+      ],
+      "ports": [
+        994,
+        1441,
+        1588,
+        2013,
+        3088,
+        3100,
+        3388,
+        3390,
+        3391,
+        9099,
+        49206,
+        49697,
+        49735,
+        49740,
+        49746,
+        49753,
+        49756,
+        49758,
+        49806,
+        50002
+      ],
+      "event_ids": [],
+      "user_agents": [],
+      "signatures": [
+        "SURICATA STREAM Packet with broken ack"
+      ],
+      "sample": {
+        "@timestamp": "2026-12-01T07:17:42.234Z",
+        "dest_port": 6601,
+        "type": "Suricata"
+      },
+      "geo": {
+        "country_code": "RU",
+        "country": "Russia",
+        "region": null,
+        "city": null,
+        "latitude": 55.7386,
+        "longitude": 37.6068
+      },
+      "asn": {
+        "number": 216473,
+        "org": "Bashinskii Vadim Ruslanovich"
       }
     },
     {
@@ -33812,6 +33810,43 @@
       }
     },
     {
+      "ip": "91.92.153.113",
+      "first_seen": "2026-11-30T08:36:46.106Z",
+      "last_seen": "2026-12-01T07:23:02.007Z",
+      "events": 66,
+      "honeypots": [
+        "Suricata",
+        "Fatt"
+      ],
+      "ports": [
+        443
+      ],
+      "event_ids": [],
+      "user_agents": [],
+      "signatures": [
+        "SURICATA Applayer Wrong direction first Data",
+        "SURICATA STREAM CLOSEWAIT FIN out of window",
+        "SURICATA STREAM spurious retransmission"
+      ],
+      "sample": {
+        "type": "Suricata",
+        "@timestamp": "2026-11-30T23:07:26.049Z",
+        "dest_port": 443
+      },
+      "geo": {
+        "country_code": "CH",
+        "country": "Switzerland",
+        "region": "Geneva",
+        "city": "Geneva",
+        "latitude": 46.2052,
+        "longitude": 6.142
+      },
+      "asn": {
+        "number": 61098,
+        "org": "Akenes SA"
+      }
+    },
+    {
       "ip": "2.57.17.136",
       "first_seen": "2026-11-30T13:37:54.103Z",
       "last_seen": "2026-12-01T06:20:15.360Z",
@@ -36499,35 +36534,6 @@
       }
     },
     {
-      "ip": "2a02:c207:0000:0000:0000:0000:0000:0002",
-      "first_seen": "2026-11-30T07:20:12.871Z",
-      "last_seen": "2026-12-01T07:13:59.277Z",
-      "events": 63,
-      "honeypots": [
-        "Suricata"
-      ],
-      "ports": [],
-      "event_ids": [],
-      "user_agents": [],
-      "signatures": [],
-      "sample": {
-        "type": "Suricata",
-        "@timestamp": "2026-12-01T06:57:29.194Z"
-      },
-      "geo": {
-        "country_code": "FR",
-        "country": "France",
-        "region": "Grand Est",
-        "city": "Lauterbourg",
-        "latitude": 48.9742,
-        "longitude": 8.1851
-      },
-      "asn": {
-        "number": 51167,
-        "org": "Contabo GmbH"
-      }
-    },
-    {
       "ip": "45.133.173.110",
       "first_seen": "2026-11-30T12:50:12.961Z",
       "last_seen": "2026-12-01T06:20:22.664Z",
@@ -38384,43 +38390,6 @@
       }
     },
     {
-      "ip": "91.92.153.113",
-      "first_seen": "2026-11-30T08:36:46.106Z",
-      "last_seen": "2026-12-01T06:00:17.386Z",
-      "events": 62,
-      "honeypots": [
-        "Suricata",
-        "Fatt"
-      ],
-      "ports": [
-        443
-      ],
-      "event_ids": [],
-      "user_agents": [],
-      "signatures": [
-        "SURICATA Applayer Wrong direction first Data",
-        "SURICATA STREAM CLOSEWAIT FIN out of window",
-        "SURICATA STREAM spurious retransmission"
-      ],
-      "sample": {
-        "type": "Suricata",
-        "@timestamp": "2026-11-30T23:07:26.049Z",
-        "dest_port": 443
-      },
-      "geo": {
-        "country_code": "CH",
-        "country": "Switzerland",
-        "region": "Geneva",
-        "city": "Geneva",
-        "latitude": 46.2052,
-        "longitude": 6.142
-      },
-      "asn": {
-        "number": 61098,
-        "org": "Akenes SA"
-      }
-    },
-    {
       "ip": "154.16.44.178",
       "first_seen": "2026-11-30T12:52:15.647Z",
       "last_seen": "2026-12-01T07:17:16.032Z",
@@ -38630,6 +38599,35 @@
       "asn": {
         "number": 25369,
         "org": "Hydra Communications Ltd"
+      }
+    },
+    {
+      "ip": "2a02:c207:0000:0000:0000:0000:0000:0002",
+      "first_seen": "2026-11-30T07:54:56.977Z",
+      "last_seen": "2026-12-01T07:13:59.277Z",
+      "events": 61,
+      "honeypots": [
+        "Suricata"
+      ],
+      "ports": [],
+      "event_ids": [],
+      "user_agents": [],
+      "signatures": [],
+      "sample": {
+        "type": "Suricata",
+        "@timestamp": "2026-11-30T22:25:29.680Z"
+      },
+      "geo": {
+        "country_code": "FR",
+        "country": "France",
+        "region": "Grand Est",
+        "city": "Lauterbourg",
+        "latitude": 48.9742,
+        "longitude": 8.1851
+      },
+      "asn": {
+        "number": 51167,
+        "org": "Contabo GmbH"
       }
     },
     {
