@@ -2,7 +2,7 @@
 
 Mirror of the public offensive.agency feeds. Data by ONYPHE, licensed CC BY 4.0.
 
-Fetched: 2026-12-02T05:22:13.824082+00:00
+Fetched: 2026-12-02T05:25:20.984831+00:00
 
 - `ips.txt` — 5709 IPs
 - `domains.txt` — 745 domains
