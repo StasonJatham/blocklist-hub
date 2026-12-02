@@ -1,13 +1,10 @@
 {
   "source": "https://www.offensive.agency/",
   "attribution": "Data by ONYPHE via offensive.agency (CC BY 4.0)",
-  "fetched_at": "2026-12-02T05:20:03.949120+00:00",
+  "fetched_at": "2026-12-02T05:22:13.824082+00:00",
   "counts": {
     "ips": 5709,
-    "domains": 745,
-    "honeypot_ip_matches": 5,
-    "honeypot_domain_matches": 0,
-    "agent_ua_matches": 0
+    "domains": 745
   },
   "files": {
     "ips.txt": {
