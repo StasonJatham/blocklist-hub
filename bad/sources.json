@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T06:22:35.333654+00:00",
+  "generated_at": "2026-12-03T06:37:18.530466+00:00",
   "category": "bad",
-  "count": 936099,
+  "count": 1100278,
   "sources": [
     "https://big.oisd.nl/",
     "https://feodotracker.abuse.ch/downloads/ipblocklist_recommended.txt",
@@ -62,10 +62,6 @@
   ],
   "failed": [
     {
-      "source": "https://raw.githubusercontent.com/AssoEchap/stalkerware-indicators/master/generated/hosts",
-      "error": "URLError"
-    },
-    {
       "source": "https://iplists.firehol.org/files/cybercrime.netset",
       "error": "HTTPError"
     },
@@ -75,7 +71,7 @@
     },
     {
       "source": "https://raw.githubusercontent.com/HexxiumCreations/threatlist/gh-pages/hexxiumthreatlist.txt",
-      "error": "RemoteDisconnected"
+      "error": "HTTPError"
     },
     {
       "source": "https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/FakeScience",
@@ -86,15 +82,7 @@
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/blocklistproject/Lists/master/malware.txt",
-      "error": "URLError"
-    },
-    {
       "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/dga.txt",
-      "error": "HTTPError"
-    },
-    {
-      "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif-medium.txt",
       "error": "HTTPError"
     },
     {
@@ -102,7 +90,15 @@
       "error": "HTTPError"
     },
     {
+      "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif-medium.txt",
+      "error": "HTTPError"
+    },
+    {
       "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tlds.txt",
+      "error": "HTTPError"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/stamparm/aux/master/maltrail-malware-domains.txt",
       "error": "HTTPError"
     },
     {
@@ -114,15 +110,7 @@
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/stamparm/aux/master/maltrail-malware-domains.txt",
-      "error": "HTTPError"
-    },
-    {
       "source": "https://raw.githubusercontent.com/tweedge/emerging-threats-pihole/master/malicious.txt",
-      "error": "HTTPError"
-    },
-    {
-      "source": "https://urlhaus.abuse.ch/downloads/hostfile/",
       "error": "HTTPError"
     },
     {
@@ -130,11 +118,11 @@
       "error": "HTTPError"
     },
     {
-      "source": "https://osint.digitalside.it/Threat-Intel/lists/latestdomains.txt",
-      "error": "URLError"
+      "source": "https://urlhaus.abuse.ch/downloads/hostfile/",
+      "error": "HTTPError"
     },
     {
-      "source": "https://www.usom.gov.tr/url-list.txt",
+      "source": "https://osint.digitalside.it/Threat-Intel/lists/latestdomains.txt",
       "error": "URLError"
     }
   ]
