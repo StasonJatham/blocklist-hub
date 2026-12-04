@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T06:37:18.530466+00:00",
+  "generated_at": "2026-12-04T05:41:05.078295+00:00",
   "category": "bad",
-  "count": 1100278,
+  "count": 499610,
   "sources": [
     "https://big.oisd.nl/",
     "https://feodotracker.abuse.ch/downloads/ipblocklist_recommended.txt",
@@ -62,10 +62,6 @@
   ],
   "failed": [
     {
-      "source": "https://iplists.firehol.org/files/cybercrime.netset",
-      "error": "HTTPError"
-    },
-    {
       "source": "https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/talos_domains_last_12_months.txt",
       "error": "HTTPError"
     },
@@ -74,19 +70,19 @@
       "error": "HTTPError"
     },
     {
+      "source": "https://iplists.firehol.org/files/cybercrime.netset",
+      "error": "HTTPError"
+    },
+    {
       "source": "https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/FakeScience",
       "error": "HTTPError"
     },
     {
       "source": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/main/RAW/Malware",
-      "error": "HTTPError"
+      "error": "RemoteDisconnected"
     },
     {
       "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/dga.txt",
-      "error": "HTTPError"
-    },
-    {
-      "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif-mini.txt",
       "error": "HTTPError"
     },
     {
@@ -98,15 +94,19 @@
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/stamparm/aux/master/maltrail-malware-domains.txt",
+      "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif-mini.txt",
       "error": "HTTPError"
     },
     {
       "source": "https://raw.githubusercontent.com/olbat/ut1-blacklists/master/malware/domains",
-      "error": "HTTPError"
+      "error": "RemoteDisconnected"
     },
     {
       "source": "https://raw.githubusercontent.com/olbat/ut1-blacklists/master/phishing/domains",
+      "error": "RemoteDisconnected"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/stamparm/aux/master/maltrail-malware-domains.txt",
       "error": "HTTPError"
     },
     {
