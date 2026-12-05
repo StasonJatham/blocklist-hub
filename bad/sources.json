@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T05:41:05.078295+00:00",
+  "generated_at": "2026-12-05T05:58:24.698843+00:00",
   "category": "bad",
-  "count": 499610,
+  "count": 976840,
   "sources": [
     "https://big.oisd.nl/",
     "https://feodotracker.abuse.ch/downloads/ipblocklist_recommended.txt",
@@ -62,6 +62,10 @@
   ],
   "failed": [
     {
+      "source": "https://iplists.firehol.org/files/cybercrime.netset",
+      "error": "HTTPError"
+    },
+    {
       "source": "https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/talos_domains_last_12_months.txt",
       "error": "HTTPError"
     },
@@ -70,16 +74,12 @@
       "error": "HTTPError"
     },
     {
-      "source": "https://iplists.firehol.org/files/cybercrime.netset",
-      "error": "HTTPError"
-    },
-    {
       "source": "https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/FakeScience",
       "error": "HTTPError"
     },
     {
       "source": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/main/RAW/Malware",
-      "error": "RemoteDisconnected"
+      "error": "HTTPError"
     },
     {
       "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/dga.txt",
@@ -98,23 +98,31 @@
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/olbat/ut1-blacklists/master/malware/domains",
-      "error": "RemoteDisconnected"
+      "source": "https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/hosts.txt",
+      "error": "URLError"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/mitchellkrogza/Phishing.Database/master/phishing-domains-ACTIVE.txt",
+      "error": "URLError"
     },
     {
       "source": "https://raw.githubusercontent.com/olbat/ut1-blacklists/master/phishing/domains",
-      "error": "RemoteDisconnected"
+      "error": "HTTPError"
     },
     {
       "source": "https://raw.githubusercontent.com/stamparm/aux/master/maltrail-malware-domains.txt",
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/tweedge/emerging-threats-pihole/master/malicious.txt",
+      "source": "https://raw.githubusercontent.com/olbat/ut1-blacklists/master/malware/domains",
       "error": "HTTPError"
     },
     {
       "source": "https://threatfox.abuse.ch/downloads/hostfile/",
+      "error": "HTTPError"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/tweedge/emerging-threats-pihole/master/malicious.txt",
       "error": "HTTPError"
     },
     {

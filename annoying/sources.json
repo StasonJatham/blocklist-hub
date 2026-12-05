@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T05:41:05.078295+00:00",
+  "generated_at": "2026-12-05T05:58:24.698843+00:00",
   "category": "annoying",
-  "count": 230265,
+  "count": 298201,
   "sources": [
     "https://adaway.org/hosts.txt",
     "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
@@ -37,15 +37,15 @@
   ],
   "failed": [
     {
-      "source": "https://cdn.jsdelivr.net/gh/nextdns/blocklists@latest/ads.txt",
-      "error": "HTTPError"
-    },
-    {
       "source": "https://raw.githubusercontent.com/badmojr/1Hosts/master/Mini/adblock.txt",
       "error": "HTTPError"
     },
     {
       "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro-plus-plus.txt",
+      "error": "HTTPError"
+    },
+    {
+      "source": "https://cdn.jsdelivr.net/gh/nextdns/blocklists@latest/ads.txt",
       "error": "HTTPError"
     }
   ]
