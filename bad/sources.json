@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T05:58:24.698843+00:00",
+  "generated_at": "2026-12-06T04:49:45.617910+00:00",
   "category": "bad",
-  "count": 976840,
+  "count": 887678,
   "sources": [
     "https://big.oisd.nl/",
     "https://feodotracker.abuse.ch/downloads/ipblocklist_recommended.txt",
@@ -86,6 +86,10 @@
       "error": "HTTPError"
     },
     {
+      "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif-mini.txt",
+      "error": "HTTPError"
+    },
+    {
       "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif-medium.txt",
       "error": "HTTPError"
     },
@@ -94,16 +98,8 @@
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif-mini.txt",
+      "source": "https://raw.githubusercontent.com/olbat/ut1-blacklists/master/malware/domains",
       "error": "HTTPError"
-    },
-    {
-      "source": "https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/hosts.txt",
-      "error": "URLError"
-    },
-    {
-      "source": "https://raw.githubusercontent.com/mitchellkrogza/Phishing.Database/master/phishing-domains-ACTIVE.txt",
-      "error": "URLError"
     },
     {
       "source": "https://raw.githubusercontent.com/olbat/ut1-blacklists/master/phishing/domains",
@@ -111,10 +107,6 @@
     },
     {
       "source": "https://raw.githubusercontent.com/stamparm/aux/master/maltrail-malware-domains.txt",
-      "error": "HTTPError"
-    },
-    {
-      "source": "https://raw.githubusercontent.com/olbat/ut1-blacklists/master/malware/domains",
       "error": "HTTPError"
     },
     {
