@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T04:49:45.617910+00:00",
+  "generated_at": "2026-12-07T05:27:38.119965+00:00",
   "category": "bad",
-  "count": 887678,
+  "count": 637625,
   "sources": [
     "https://big.oisd.nl/",
     "https://feodotracker.abuse.ch/downloads/ipblocklist_recommended.txt",
@@ -82,15 +82,19 @@
       "error": "HTTPError"
     },
     {
+      "source": "https://raw.githubusercontent.com/blocklistproject/Lists/master/malware.txt",
+      "error": "RemoteDisconnected"
+    },
+    {
       "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/dga.txt",
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif-mini.txt",
+      "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif-medium.txt",
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif-medium.txt",
+      "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif-mini.txt",
       "error": "HTTPError"
     },
     {
@@ -102,15 +106,11 @@
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/olbat/ut1-blacklists/master/phishing/domains",
-      "error": "HTTPError"
-    },
-    {
       "source": "https://raw.githubusercontent.com/stamparm/aux/master/maltrail-malware-domains.txt",
       "error": "HTTPError"
     },
     {
-      "source": "https://threatfox.abuse.ch/downloads/hostfile/",
+      "source": "https://raw.githubusercontent.com/olbat/ut1-blacklists/master/phishing/domains",
       "error": "HTTPError"
     },
     {
@@ -119,6 +119,10 @@
     },
     {
       "source": "https://urlhaus.abuse.ch/downloads/hostfile/",
+      "error": "HTTPError"
+    },
+    {
+      "source": "https://threatfox.abuse.ch/downloads/hostfile/",
       "error": "HTTPError"
     },
     {
