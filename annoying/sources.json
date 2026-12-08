@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T05:27:38.119965+00:00",
+  "generated_at": "2026-12-08T04:55:16.997925+00:00",
   "category": "annoying",
-  "count": 313808,
+  "count": 340500,
   "sources": [
     "https://adaway.org/hosts.txt",
     "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
@@ -37,24 +37,16 @@
   ],
   "failed": [
     {
-      "source": "https://cdn.jsdelivr.net/gh/nextdns/blocklists@latest/ads.txt",
-      "error": "RemoteDisconnected"
-    },
-    {
       "source": "https://raw.githubusercontent.com/badmojr/1Hosts/master/Mini/adblock.txt",
-      "error": "RemoteDisconnected"
-    },
-    {
-      "source": "https://raw.githubusercontent.com/badmojr/1Hosts/master/Lite/adblock.txt",
-      "error": "RemoteDisconnected"
+      "error": "HTTPError"
     },
     {
       "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro-plus-plus.txt",
       "error": "HTTPError"
     },
     {
-      "source": "https://someonewhocares.org/hosts/#:~:text=,See%20below%20for%20acknowledgements)",
-      "error": "IncompleteRead"
+      "source": "https://cdn.jsdelivr.net/gh/nextdns/blocklists@latest/ads.txt",
+      "error": "HTTPError"
     }
   ]
 }

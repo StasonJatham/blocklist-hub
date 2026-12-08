@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T05:27:38.119965+00:00",
+  "generated_at": "2026-12-08T04:55:16.997925+00:00",
   "category": "bad",
-  "count": 637625,
+  "count": 685394,
   "sources": [
     "https://big.oisd.nl/",
     "https://feodotracker.abuse.ch/downloads/ipblocklist_recommended.txt",
@@ -66,11 +66,11 @@
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/talos_domains_last_12_months.txt",
+      "source": "https://raw.githubusercontent.com/HexxiumCreations/threatlist/gh-pages/hexxiumthreatlist.txt",
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/HexxiumCreations/threatlist/gh-pages/hexxiumthreatlist.txt",
+      "source": "https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/talos_domains_last_12_months.txt",
       "error": "HTTPError"
     },
     {
@@ -82,15 +82,7 @@
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/blocklistproject/Lists/master/malware.txt",
-      "error": "RemoteDisconnected"
-    },
-    {
       "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/dga.txt",
-      "error": "HTTPError"
-    },
-    {
-      "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif-medium.txt",
       "error": "HTTPError"
     },
     {
@@ -98,11 +90,15 @@
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tlds.txt",
+      "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif-medium.txt",
       "error": "HTTPError"
     },
     {
       "source": "https://raw.githubusercontent.com/olbat/ut1-blacklists/master/malware/domains",
+      "error": "HTTPError"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tlds.txt",
       "error": "HTTPError"
     },
     {
