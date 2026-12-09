@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T04:55:16.997925+00:00",
+  "generated_at": "2026-12-09T05:02:17.344643+00:00",
   "category": "bad",
-  "count": 685394,
+  "count": 698643,
   "sources": [
     "https://big.oisd.nl/",
     "https://feodotracker.abuse.ch/downloads/ipblocklist_recommended.txt",
@@ -66,11 +66,11 @@
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/HexxiumCreations/threatlist/gh-pages/hexxiumthreatlist.txt",
+      "source": "https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/talos_domains_last_12_months.txt",
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/talos_domains_last_12_months.txt",
+      "source": "https://raw.githubusercontent.com/HexxiumCreations/threatlist/gh-pages/hexxiumthreatlist.txt",
       "error": "HTTPError"
     },
     {
@@ -86,15 +86,11 @@
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif-mini.txt",
-      "error": "HTTPError"
-    },
-    {
       "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif-medium.txt",
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/olbat/ut1-blacklists/master/malware/domains",
+      "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif-mini.txt",
       "error": "HTTPError"
     },
     {
@@ -102,11 +98,15 @@
       "error": "HTTPError"
     },
     {
+      "source": "https://raw.githubusercontent.com/olbat/ut1-blacklists/master/phishing/domains",
+      "error": "HTTPError"
+    },
+    {
       "source": "https://raw.githubusercontent.com/stamparm/aux/master/maltrail-malware-domains.txt",
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/olbat/ut1-blacklists/master/phishing/domains",
+      "source": "https://raw.githubusercontent.com/olbat/ut1-blacklists/master/malware/domains",
       "error": "HTTPError"
     },
     {
@@ -114,11 +114,11 @@
       "error": "HTTPError"
     },
     {
-      "source": "https://urlhaus.abuse.ch/downloads/hostfile/",
+      "source": "https://threatfox.abuse.ch/downloads/hostfile/",
       "error": "HTTPError"
     },
     {
-      "source": "https://threatfox.abuse.ch/downloads/hostfile/",
+      "source": "https://urlhaus.abuse.ch/downloads/hostfile/",
       "error": "HTTPError"
     },
     {
