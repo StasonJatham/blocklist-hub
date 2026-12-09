@@ -2,10 +2,10 @@
 
 Mirror of the public offensive.agency feeds. Data by ONYPHE, licensed CC BY 4.0.
 
-Fetched: 2026-12-08T04:33:28.637774+00:00
+Fetched: 2026-12-09T04:31:50.614791+00:00
 
-- `ips.txt` — 5104 IPs
-- `domains.txt` — 489 domains
+- `ips.txt` — 5366 IPs
+- `domains.txt` — 644 domains
 - `hosts.json` — host records
 - `hosts.csv` — host CSV
 - `misp.json` — MISP event feed
