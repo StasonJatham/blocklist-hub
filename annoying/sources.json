@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T05:02:17.344643+00:00",
+  "generated_at": "2026-12-10T05:26:33.640201+00:00",
   "category": "annoying",
-  "count": 349124,
+  "count": 313118,
   "sources": [
     "https://adaway.org/hosts.txt",
     "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
@@ -41,20 +41,20 @@
       "error": "HTTPError"
     },
     {
+      "source": "https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Spam/hosts",
+      "error": "URLError"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADomains.txt",
+      "error": "URLError"
+    },
+    {
       "source": "https://raw.githubusercontent.com/badmojr/1Hosts/master/Mini/adblock.txt",
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt",
-      "error": "RemoteDisconnected"
-    },
-    {
       "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro-plus-plus.txt",
       "error": "HTTPError"
-    },
-    {
-      "source": "https://v.firebog.net/hosts/Easylist.txt",
-      "error": "IncompleteRead"
     }
   ]
 }

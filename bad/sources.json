@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T05:02:17.344643+00:00",
+  "generated_at": "2026-12-10T05:26:33.640201+00:00",
   "category": "bad",
-  "count": 698643,
+  "count": 625353,
   "sources": [
     "https://big.oisd.nl/",
     "https://feodotracker.abuse.ch/downloads/ipblocklist_recommended.txt",
@@ -62,7 +62,11 @@
   ],
   "failed": [
     {
-      "source": "https://iplists.firehol.org/files/cybercrime.netset",
+      "source": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-agh-online.txt",
+      "error": "URLError"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/HexxiumCreations/threatlist/gh-pages/hexxiumthreatlist.txt",
       "error": "HTTPError"
     },
     {
@@ -70,11 +74,11 @@
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/HexxiumCreations/threatlist/gh-pages/hexxiumthreatlist.txt",
+      "source": "https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/FakeScience",
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/FakeScience",
+      "source": "https://iplists.firehol.org/files/cybercrime.netset",
       "error": "HTTPError"
     },
     {
@@ -86,11 +90,11 @@
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif-medium.txt",
+      "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif-mini.txt",
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif-mini.txt",
+      "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif-medium.txt",
       "error": "HTTPError"
     },
     {
@@ -102,19 +106,19 @@
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/stamparm/aux/master/maltrail-malware-domains.txt",
-      "error": "HTTPError"
-    },
-    {
       "source": "https://raw.githubusercontent.com/olbat/ut1-blacklists/master/malware/domains",
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/tweedge/emerging-threats-pihole/master/malicious.txt",
+      "source": "https://raw.githubusercontent.com/stamparm/aux/master/maltrail-malware-domains.txt",
       "error": "HTTPError"
     },
     {
       "source": "https://threatfox.abuse.ch/downloads/hostfile/",
+      "error": "HTTPError"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/tweedge/emerging-threats-pihole/master/malicious.txt",
       "error": "HTTPError"
     },
     {
