@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T05:11:53.796401+00:00",
+  "generated_at": "2026-12-13T04:40:17.781511+00:00",
   "category": "bad",
-  "count": 600517,
+  "count": 704125,
   "sources": [
     "https://big.oisd.nl/",
     "https://feodotracker.abuse.ch/downloads/ipblocklist_recommended.txt",
@@ -70,11 +70,11 @@
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/talos_domains_last_12_months.txt",
+      "source": "https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/FakeScience",
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/FakeScience",
+      "source": "https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/talos_domains_last_12_months.txt",
       "error": "HTTPError"
     },
     {
@@ -98,7 +98,7 @@
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/olbat/ut1-blacklists/master/phishing/domains",
+      "source": "https://raw.githubusercontent.com/olbat/ut1-blacklists/master/malware/domains",
       "error": "HTTPError"
     },
     {
@@ -106,7 +106,7 @@
       "error": "HTTPError"
     },
     {
-      "source": "https://raw.githubusercontent.com/olbat/ut1-blacklists/master/malware/domains",
+      "source": "https://raw.githubusercontent.com/olbat/ut1-blacklists/master/phishing/domains",
       "error": "HTTPError"
     },
     {
