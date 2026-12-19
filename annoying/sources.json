@@ -1,13 +1,12 @@
 {
-  "generated_at": "2026-12-18T04:39:26.646322+00:00",
+  "generated_at": "2026-12-19T05:02:48.679429+00:00",
   "category": "annoying",
-  "count": 328866,
+  "count": 291838,
   "sources": [
     "https://adaway.org/hosts.txt",
     "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
     "https://adguardteam.github.io/HostlistsRegistry/assets/filter_59.txt",
     "https://big.oisd.nl/",
-    "https://cdn.jsdelivr.net/gh/nextdns/blocklists@latest/ads.txt",
     "https://easylist.to/easylist/easylist.txt",
     "https://hostfiles.frogeye.fr/firstparty-trackers-hosts.txt",
     "https://hosts.anudeep.me/mirror/adservers.txt",
@@ -18,11 +17,9 @@
     "https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADomains.txt",
     "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
     "https://raw.githubusercontent.com/badmojr/1Hosts/master/Lite/adblock.txt",
-    "https://raw.githubusercontent.com/badmojr/1Hosts/master/Mini/adblock.txt",
     "https://raw.githubusercontent.com/crazy-max/WindowsSpyBlocker/master/data/dnscrypt/spy.txt",
     "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/light.txt",
     "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt",
-    "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro-plus-plus.txt",
     "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt",
     "https://someonewhocares.org/hosts/#:~:text=,See%20below%20for%20acknowledgements)",
     "https://someonewhocares.org/hosts/hosts",
@@ -35,18 +32,5 @@
     "https://winhelp2002.mvps.org/hosts.txt",
     "https://www.github.developerdan.com/hosts/lists/ads-and-tracking-extended.txt"
   ],
-  "failed": [
-    {
-      "source": "https://cdn.jsdelivr.net/gh/nextdns/blocklists@latest/ads.txt",
-      "error": "HTTPError"
-    },
-    {
-      "source": "https://raw.githubusercontent.com/badmojr/1Hosts/master/Mini/adblock.txt",
-      "error": "HTTPError"
-    },
-    {
-      "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro-plus-plus.txt",
-      "error": "HTTPError"
-    }
-  ]
+  "failed": []
 }
