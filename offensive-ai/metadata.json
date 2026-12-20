@@ -1,51 +1,51 @@
 {
   "source": "https://www.offensive.agency/",
   "attribution": "Data by ONYPHE via offensive.agency (CC BY 4.0)",
-  "fetched_at": "2026-12-19T04:37:26.246532+00:00",
+  "fetched_at": "2026-12-20T04:37:53.358187+00:00",
   "counts": {
-    "ips": 7086,
-    "domains": 2338
+    "ips": 7267,
+    "domains": 2384
   },
   "files": {
     "ips.txt": {
       "url": "https://www.offensive.agency/api/v1/feeds/ips.txt",
-      "bytes": 100439,
-      "sha256": "f249af9bc901ffac4628392c3a9ca592093bc90d8567efb5e79e0fbe0f148cb6"
+      "bytes": 102979,
+      "sha256": "330de420cd343219f41812cbf8f5e9279f0e5ad5b03b094503a2f5b541afac1d"
     },
     "domains.txt": {
       "url": "https://www.offensive.agency/api/v1/feeds/domains.txt",
-      "bytes": 43737,
-      "sha256": "665f6be6c9a0e8cd3402622551f1f3ff66955a62020eeb3163f893dde1da781d"
+      "bytes": 44892,
+      "sha256": "696ea4eca471bf4c78831bfe79d3a50eac6913336aa2e5e0370e28243280b113"
     },
     "hosts.json": {
       "url": "https://www.offensive.agency/api/hosts.json",
-      "bytes": 3240884,
-      "sha256": "4b6c870148d86df2f5e7350ba27ee9e4bcae069d62bfbbe199dd53cef84a8b48"
+      "bytes": 3319096,
+      "sha256": "6a94943f95503128348d471f8fc0b6d7229f3bee5de718b7b530d55935526ea9"
     },
     "hosts.csv": {
       "url": "https://www.offensive.agency/api/v1/feeds/hosts.csv",
-      "bytes": 867284,
-      "sha256": "d79bd28ddd44e0cb1fbe853a5f985274e9fdfe162cab0bb9cc8f150c57143d3f"
+      "bytes": 888754,
+      "sha256": "6532c439f39e98d1985b4f1ebdaa92655b8e99bac0ebd0d1ffc57aa789caa66d"
     },
     "misp.json": {
       "url": "https://www.offensive.agency/api/v1/feeds/misp.json",
-      "bytes": 2963263,
-      "sha256": "bc0e4a767e9cfff9ed1e52b4ce9b9858f087526e64669846b80be88c46eb46b1"
+      "bytes": 3034500,
+      "sha256": "cb07f46a7c4966f9718130427522752dfbde2a154dd7c9247ffe295d32ba4de7"
     },
     "stix.json": {
       "url": "https://www.offensive.agency/api/v1/feeds/stix.json",
-      "bytes": 8323002,
-      "sha256": "25c6b8aa06b3811268c1a2c564c1e248808c654a55e93c9a1d8d76568e933a5d"
+      "bytes": 8527718,
+      "sha256": "1ea92929cd5cbe6ef54f72e3305fd0da25c3a9cad2f728ec26e620ead722c782"
     },
     "hosts.ndjson": {
       "url": "https://www.offensive.agency/api/v1/feeds/hosts.ndjson",
-      "bytes": 3733823,
-      "sha256": "9ee460375e74d22321f64fe2e24269b0bb92a19e3a60b805efc205a7e09c39c0"
+      "bytes": 3819319,
+      "sha256": "42f901da5f4030af58ef37685825075c5ee06ea030382a2819d657510e32cfd2"
     },
     "suricata.rules": {
       "url": "https://www.offensive.agency/api/v1/feeds/suricata.rules",
-      "bytes": 118924,
-      "sha256": "66b7a92b1e85a29967031be3098e5b7cb748da7f34cf9b51c6d1cfd9b776a1bf"
+      "bytes": 121434,
+      "sha256": "da99a717aeb711aa4817456016153d12741a8ec14f214029718045b3c3e9410f"
     }
   }
 }
