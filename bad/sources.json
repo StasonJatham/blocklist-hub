@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T04:33:39.453892+00:00",
+  "generated_at": "2026-12-21T04:53:18.789647+00:00",
   "category": "bad",
-  "count": 885757,
+  "count": 757108,
   "sources": [
     "https://big.oisd.nl/",
     "https://feodotracker.abuse.ch/downloads/ipblocklist_recommended.txt",
@@ -49,10 +49,5 @@
     "https://v.firebog.net/hosts/Prigent-Crypto.txt",
     "https://www.usom.gov.tr/url-list.txt"
   ],
-  "failed": [
-    {
-      "source": "https://phishing.army/download/phishing_army_blocklist.txt",
-      "error": "IncompleteRead"
-    }
-  ]
+  "failed": []
 }
