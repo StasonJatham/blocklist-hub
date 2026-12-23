@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T05:05:24.237774+00:00",
+  "generated_at": "2026-12-23T04:34:35.706757+00:00",
   "category": "bad",
-  "count": 709690,
+  "count": 765595,
   "sources": [
     "https://big.oisd.nl/",
     "https://feodotracker.abuse.ch/downloads/ipblocklist_recommended.txt",
@@ -51,8 +51,16 @@
   ],
   "failed": [
     {
-      "source": "https://phishing.army/download/phishing_army_blocklist.txt",
-      "error": "IncompleteRead"
+      "source": "https://phishing.army/download/phishing_army_blocklist_extended.txt",
+      "error": "URLError"
+    },
+    {
+      "source": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-agh-online.txt",
+      "error": "URLError"
+    },
+    {
+      "source": "https://gitlab.com/quidsup/notrack-blocklists/raw/master/notrack-malware.txt",
+      "error": "URLError"
     },
     {
       "source": "https://raw.githubusercontent.com/mitchellkrogza/Phishing.Database/master/phishing-domains-ACTIVE.txt",
