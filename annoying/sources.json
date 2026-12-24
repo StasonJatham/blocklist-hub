@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T04:34:35.706757+00:00",
+  "generated_at": "2026-12-24T04:59:05.230469+00:00",
   "category": "annoying",
-  "count": 353898,
+  "count": 306181,
   "sources": [
     "https://adaway.org/hosts.txt",
     "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
@@ -32,10 +32,5 @@
     "https://winhelp2002.mvps.org/hosts.txt",
     "https://www.github.developerdan.com/hosts/lists/ads-and-tracking-extended.txt"
   ],
-  "failed": [
-    {
-      "source": "https://someonewhocares.org/hosts/#:~:text=,See%20below%20for%20acknowledgements)",
-      "error": "IncompleteRead"
-    }
-  ]
+  "failed": []
 }
