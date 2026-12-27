@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T04:18:54.651369+00:00",
+  "generated_at": "2026-12-27T05:09:09.540055+00:00",
   "category": "bad",
-  "count": 1071252,
+  "count": 495222,
   "sources": [
     "https://big.oisd.nl/",
     "https://feodotracker.abuse.ch/downloads/ipblocklist_recommended.txt",
@@ -50,6 +50,10 @@
     "https://www.usom.gov.tr/url-list.txt"
   ],
   "failed": [
+    {
+      "source": "https://phishing.army/download/phishing_army_blocklist.txt",
+      "error": "IncompleteRead"
+    },
     {
       "source": "https://raw.githubusercontent.com/mitchellkrogza/Phishing.Database/master/phishing-domains-ACTIVE.txt",
       "error": "HTTPError"
