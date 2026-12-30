@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T04:04:30.011457+00:00",
+  "generated_at": "2026-12-30T04:48:15.004492+00:00",
   "category": "bad",
-  "count": 1129113,
+  "count": 517404,
   "sources": [
     "https://big.oisd.nl/",
     "https://feodotracker.abuse.ch/downloads/ipblocklist_recommended.txt",
@@ -51,20 +51,12 @@
   ],
   "failed": [
     {
-      "source": "https://raw.githubusercontent.com/AssoEchap/stalkerware-indicators/master/generated/hosts",
-      "error": "URLError"
+      "source": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/RAW/Malware",
+      "error": "RemoteDisconnected"
     },
     {
-      "source": "https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Risk/hosts",
-      "error": "URLError"
-    },
-    {
-      "source": "https://openphish.com/feed.txt",
-      "error": "URLError"
-    },
-    {
-      "source": "https://raw.githubusercontent.com/DandelionSprout/adfilt/master/Alternate%20versions%20Anti-Malware%20List/AntiMalwareHosts.txt",
-      "error": "URLError"
+      "source": "https://raw.githubusercontent.com/Spam404/lists/master/main-blacklist.txt",
+      "error": "RemoteDisconnected"
     },
     {
       "source": "https://raw.githubusercontent.com/mitchellkrogza/Phishing.Database/master/phishing-domains-ACTIVE.txt",
