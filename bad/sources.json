@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T04:48:15.004492+00:00",
+  "generated_at": "2026-12-31T05:00:58.384652+00:00",
   "category": "bad",
-  "count": 517404,
+  "count": 474686,
   "sources": [
     "https://big.oisd.nl/",
     "https://feodotracker.abuse.ch/downloads/ipblocklist_recommended.txt",
@@ -50,14 +50,6 @@
     "https://www.usom.gov.tr/url-list.txt"
   ],
   "failed": [
-    {
-      "source": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/RAW/Malware",
-      "error": "RemoteDisconnected"
-    },
-    {
-      "source": "https://raw.githubusercontent.com/Spam404/lists/master/main-blacklist.txt",
-      "error": "RemoteDisconnected"
-    },
     {
       "source": "https://raw.githubusercontent.com/mitchellkrogza/Phishing.Database/master/phishing-domains-ACTIVE.txt",
       "error": "HTTPError"
